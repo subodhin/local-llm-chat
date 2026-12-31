@@ -6,7 +6,7 @@ This is a simple chat application built with Express, Socket.io, and a local Oll
 
 - Real-time chat functionality using Socket.io
 - Integration with a local Ollama model to generate responses
-- Serves a React frontend
+- React-based frontend interface
 
 ## Prerequisites
 
@@ -39,7 +39,7 @@ This is a simple chat application built with Express, Socket.io, and a local Oll
 3. Build the React frontend:
 
     ```bash
-    cd /home/subodhi/Desktop/Apps\ 2025/reactjsnew/chat-app
+    cd <frontend-directory>
     npm install
     npm run build
     cd -
@@ -55,16 +55,12 @@ This is a simple chat application built with Express, Socket.io, and a local Oll
 
     ```bash
     which ollama
-    /usr/local/bin/ollama
     ```
 
 6. Check installed models:
 
     ```bash
     ls ~/.ollama/models
-    # Expected output:
-    # phi -> ~2.2 GB
-    # mistral -> ~4–5 GB
     ```
 
 ## Running the App
@@ -108,6 +104,10 @@ This is a simple chat application built with Express, Socket.io, and a local Oll
 
 - Ensure the Ollama model is installed and accessible via the command line.
 - Check the server logs for any errors related to the `exec` function.
+
+## Related Repository
+
+- Frontend: [Local LLM Chat UI](https://github.com/subodhin/local-llm-chat-ui)
 
 ## License
 
